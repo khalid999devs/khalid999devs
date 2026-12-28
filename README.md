@@ -1,111 +1,57 @@
-<picture>
-  <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/hello-dark-phone.svg">
-  <source media="(max-width: 600px)" srcset="assets/hello-light-phone.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hello-dark.svg">
-  <img src="assets/hello-light.svg" width="100%" alt="Khalid Ahammed. Software engineer for web, mobile and applied AI. Open to remote work.">
-</picture>
+<p><a href="https://khalidahammed.com"><picture><source type="image/avif" media="(max-width: 600px)" srcset="profile/banner-phone.avif"><source type="image/avif" srcset="profile/banner.avif"><source media="(max-width: 600px)" srcset="profile/banner-phone.webp"><img src="profile/banner.webp" width="100%" alt="AI that works in real products. Open to remote roles. A black hole with a ring made of source code."></picture></a></p>
 
-Hi, I'm Khalid. I build web and mobile apps and the AI inside them. I like doing all of it, from the first idea to the day people use it.
+I build mobile and web apps and the AI features inside them. I like doing the whole thing, from the first sketch to the day people can open it.
 
-**I'm looking for a remote job.** Full-time is best for me. Part-time and contract work are fine too and I can start right away. The easiest way to reach me is [khalidahammeduzzal@gmail.com](mailto:khalidahammeduzzal@gmail.com).
+From July 2025 to June 2026 I was a Full-Stack Software Engineer at [Liftoff (GymBros Inc.)](https://liftoffrank.com), a fitness app with 4M+ members. I built its iOS widgets, Live Activities and Apple Health sync. I also designed and built the core of the camera engine in [Jump AI](https://apps.apple.com/us/app/jump-ai-jump-higher-faster/id6748652914), which watches you jump and works out how high you went.
 
-[**Portfolio**](https://khalidahammed.com) &nbsp;·&nbsp; [**LinkedIn**](https://linkedin.com/in/khalid-ahammed) &nbsp;·&nbsp; [**Short video intro**](https://youtu.be/Jpi2ndPsRYU) &nbsp;·&nbsp; [**X**](https://x.com/khalid999devs) &nbsp;·&nbsp; [**npm**](https://www.npmjs.com/~khalid999devs)
+In open source I have [18 merged pull requests](https://github.com/VecterAI/reacher-x/pulls?q=is%3Apr+author%3Akhalid999devs+is%3Amerged) in ReacherX, an AI people search. The biggest one is the benchmark that shows if the search got better or worse.
+
+Here is [a short video of me](https://youtu.be/Jpi2ndPsRYU) and my email is [khalidahammeduzzal@gmail.com](mailto:khalidahammeduzzal@gmail.com).
 
 <br>
 
-## What I've done so far
+<p><a href="https://focusbond.online"><picture><source type="image/avif" media="(max-width: 600px)" srcset="profile/focusbond-phone.avif"><source type="image/avif" srcset="profile/focusbond.avif"><source media="(max-width: 600px)" srcset="profile/focusbond-phone.webp"><img src="profile/focusbond.webp" width="100%" alt="FocusBond. Focus with friends. Leave and everyone sees. focusbond.online"></picture></a></p>
 
-- I worked for a year at [Liftoff (GymBros Inc.)](https://liftoffrank.com), a fitness app with 4M+ members. I made its iOS widgets, Live Activities and Apple Health sync. I also designed and built the core of the camera engine behind [Jump AI](https://apps.apple.com/us/app/jump-ai-jump-higher-faster/id6748652914), which measures how high you jump.
-- Four of my products are live and you can open all of them below.
-- 18 of my pull requests are merged in [ReacherX](https://github.com/VecterAI/reacher-x/pulls?q=is%3Apr+author%3Akhalid999devs+is%3Amerged), an open source people search.
-- My pose detection package has more than 5,300 downloads on npm.
+This is my newest app and I built all of it alone. Up to six friends share one room and one timer. The server only sends the time when the session ends. Each device checks how far its own clock is off and counts down alone, so everyone sees the same second. I also made [a short 3D film](https://youtu.be/UbxfjLQMulA) about it.
 
 <br>
 
-## FocusBond
+<p><a href="https://www.tieproof.app"><picture><source media="(max-width: 600px)" srcset="profile/tieproof-phone.webp"><img src="profile/tieproof.webp" width="49.9%" alt="TieProof. Know it ties before you send it. tieproof.app"></picture></a><a href="https://scamoffer.com"><picture><source media="(max-width: 600px)" srcset="profile/scamoffer-phone.webp"><img src="profile/scamoffer.webp" width="49.9%" alt="ScamOffer. Is this job offer a scam? scamoffer.com"></picture></a><a href="https://www.npmjs.com/package/react-native-pose-detection"><picture><source media="(max-width: 600px)" srcset="profile/pose-phone.webp"><img src="profile/pose.webp" width="49.9%" alt="react-native-pose-detection. 33 body points, live on the phone. Install it from npm"></picture></a><a href="https://play.google.com/store/apps/details?id=app.piccove"><picture><source media="(max-width: 600px)" srcset="profile/piccove-phone.webp"><img src="profile/piccove.webp" width="49.9%" alt="Piccove. Shoot it sorted. Find it by a word. Google Play"></picture></a></p>
 
-<a href="https://focusbond.online"><img src="assets/focusbond.webp" width="100%" alt="FocusBond, focus with friends. Six friends read and work in one library room. focusbond.online"></a>
+**TieProof** compares a slide deck with the spreadsheet behind it and shows the numbers that don't match. I'm building it with one co-founder. The matching, the number checks and the AI part are mine. You can open [a sample report](https://tieproof.app/sample).
 
-My newest product and the one I'm most proud of. Up to six friends sit in one room and share one timer. If you leave, your lamp turns red and everyone sees it.
+**ScamOffer** marks the lines in a job offer that look like a scam and says why. It reads any language and it's free.
 
-I designed and built it alone. Every room runs in its own Cloudflare Durable Object and more than 200 test files check that all six people see the same thing.
+**react-native-pose-detection** is native Swift and Kotlin with a TypeScript API. It times every detection, picks a speed the phone can hold and slows down when the phone gets warm. It has 5,300+ downloads. The code flying around in the banner is [from this package](https://github.com/khalid999devs/react-native-pose-detection).
 
-[**Open a room at focusbond.online**](https://focusbond.online), it's free and needs no sign-up. I also made [9 Tonight](https://youtu.be/UbxfjLQMulA), a short 3D film about it.
-
-<br>
-
-## More things you can open
-
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://www.tieproof.app"><img src="assets/tieproof.jpg" width="100%" alt="TieProof, know it ties before you send it"></a>
-<h3>TieProof</h3>
-Finds the numbers in a pitch deck that don't match the spreadsheet behind it. I built it with one co-founder and wrote the matching and the AI part.
-<br><br>
-<a href="https://tieproof.app/sample"><b>See a sample report</b></a>
-</td>
-<td width="50%" valign="top">
-<a href="https://piccove.pages.dev"><img src="assets/piccove.jpg" width="100%" alt="Piccove, a camera app that finds photos by the words in them"></a>
-<h3>Piccove</h3>
-An Android camera app that finds a photo by the words in it. It has no internet permission, so your photos stay on your phone.
-<br><br>
-<a href="https://play.google.com/store/apps/details?id=app.piccove"><b>Get it on Google Play</b></a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/khalid999devs/react-native-pose-detection"><img src="assets/pose.jpg" width="100%" alt="react-native-pose-detection, pose tracking on the phone"></a>
-<h3>react-native-pose-detection</h3>
-Follows 33 points of the body in the live camera, on iOS and Android. It measures the phone and slows down before the phone gets hot.
-<br><br>
-<a href="https://www.npmjs.com/package/react-native-pose-detection"><b>Install it from npm</b></a>
-</td>
-<td width="50%" valign="top">
-<a href="https://scamoffer.com"><img src="assets/scamoffer.jpg" width="100%" alt="ScamOffer, check a job or task offer for scam signs"></a>
-<h3>ScamOffer</h3>
-Paste a job offer and it shows you the signs of a scam. It works in English, Bangla and Hindi and it's free.
-<br><br>
-<a href="https://scamoffer.com"><b>Check an offer</b></a>
-</td>
-</tr>
-</table>
+**Piccove** sorts your photos by topic and finds them by the words in them. It has no internet permission, so it can't send your photos anywhere.
 
 <br>
 
-## Open source
+## How I work with AI
 
-**[ReacherX](https://github.com/VecterAI/reacher-x)** &nbsp; I wrote the benchmarks for its AI people search and contact lookup. After that I fixed how it reads profiles and what happens to jobs that get stuck.
+AI reads messy files well but it doesn't notice its own mistakes. So in my products it reads and explains, and normal code makes the decision. In TieProof an explanation is thrown away if it uses a number that wasn't in the files or gets the maths wrong.
 
-**[SourceRipple](https://github.com/khalid999devs/SourceRipple)** &nbsp; Watches the docs of the services you use. When a page changes, it tells you which of your own services depend on that part. Java, Spring Boot, React and MCP.
+I test the AI like any other part. Almost a quarter of ScamOffer's AI explanations were failing and the log only said "provider error". I replayed those calls and saw that the model used its whole token limit on reasoning before it wrote a word. I turned the reasoning off and the next run had no failures.
 
-<br>
+I run models on the device when I can. Piccove and the pose package both do that and both work offline.
 
-## What I work with
-
-<picture>
-  <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/tools-dark-phone.svg">
-  <source media="(max-width: 600px)" srcset="assets/tools-light-phone.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/tools-dark.svg">
-  <img src="assets/tools-light.svg" width="100%" alt="TypeScript, React Native, Next.js, Node.js, Swift, Kotlin, Flutter, Python, FastAPI, PostgreSQL, Cloudflare and Docker">
-</picture>
-
-<details>
-<summary>The full list</summary>
-<br>
-
-**Mobile** &nbsp; React Native, Expo, Swift, SwiftUI, Kotlin, Flutter, native modules, widgets, Live Activities, HealthKit
-
-**Web** &nbsp; TypeScript, JavaScript, React, Next.js, Node.js, Express, Tailwind CSS
-
-**Backend** &nbsp; Python, FastAPI, PostgreSQL, Prisma, Java, Spring Boot, REST APIs
-
-**Cloud** &nbsp; Cloudflare Workers, Durable Objects, Google Cloud Run, Vercel, Docker, GitHub Actions, CI/CD
-
-**AI** &nbsp; LLM apps, AI agents, tool calling, evals, embeddings, MCP, MediaPipe, OCR, computer vision
-
-</details>
+I build with coding agents too. They follow rules I write down, every big decision is saved with its reason and nothing goes live if a test fails.
 
 <br>
 
-If you're hiring or you have something you want built, [write to me](mailto:khalidahammeduzzal@gmail.com).
+## Also here
+
+[**SourceRipple**](https://github.com/khalid999devs/SourceRipple) watches the API docs your product depends on and tells you which of your services a change will touch. It has an MCP server, so an AI agent can ask it too. I built it with two teammates in Java, Spring Boot and React.
+
+[**22 bit computer**](https://github.com/khalid999devs/simple_22-bit-computer) is a small computer I built from logic gates to see how a CPU works inside. It has its own adders, registers, control unit and memory and it runs the programs you load into it.
+
+<br>
+
+## Tools
+
+**AI** &nbsp; LLM apps, agents, tool calling, evals, embeddings, MCP, MediaPipe, OCR, computer vision<br>
+**Mobile** &nbsp; React Native, Expo, Swift, SwiftUI, Kotlin, Flutter, native modules, widgets, HealthKit<br>
+**Web** &nbsp; TypeScript, React, Next.js, Node.js, Express, Tailwind CSS, Three.js<br>
+**Backend** &nbsp; Python, FastAPI, PostgreSQL, Prisma, Java, Spring Boot<br>
+**Cloud** &nbsp; Cloudflare Workers, Durable Objects, Google Cloud Run, Vercel, Docker, GitHub Actions
