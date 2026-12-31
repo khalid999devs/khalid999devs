@@ -4,7 +4,7 @@ I build mobile and web apps and the AI features inside them. I like doing the wh
 
 From July 2025 to June 2026 I was a Full-Stack Software Engineer at [Liftoff (GymBros Inc.)](https://liftoffrank.com), a fitness app with 4M+ members. I built its iOS widgets, Live Activities and Apple Health sync. I also designed and built the core of the camera engine in [Jump AI](https://apps.apple.com/us/app/jump-ai-jump-higher-faster/id6748652914), which watches you jump and works out how high you went.
 
-In open source I have [18 merged pull requests](https://github.com/VecterAI/reacher-x/pulls?q=is%3Apr+author%3Akhalid999devs+is%3Amerged) in ReacherX, an AI people search. The biggest one is the benchmark that shows if the search got better or worse.
+In open source I have [19 merged pull requests](https://github.com/VecterAI/reacher-x/pulls?q=is%3Apr+author%3Akhalid999devs+is%3Amerged) in 🆁&nbsp;[ReacherX](https://github.com/VecterAI/reacher-x), an AI people search. My biggest contributions are the search benchmark harness and the CSV export feature.
 
 Here is [a short video of me](https://youtu.be/Jpi2ndPsRYU) and my email is [khalidahammeduzzal@gmail.com](mailto:khalidahammeduzzal@gmail.com).
 
@@ -25,6 +25,14 @@ This is my newest app and I built all of it alone. Up to six friends share one r
 **react-native-pose-detection** is native Swift and Kotlin with a TypeScript API. It times every detection, picks a speed the phone can hold and slows down when the phone gets warm. It has 5,300+ downloads. The code flying around in the banner is [from this package](https://github.com/khalid999devs/react-native-pose-detection).
 
 **Piccove** sorts your photos by topic and finds them by the words in them. It has no internet permission, so it can't send your photos anywhere.
+
+<br>
+
+## Open source
+
+<p><a href="https://github.com/VecterAI/reacher-x"><img src="https://nmx18xidmv.ufs.sh/f/uF4FhwZJse4NjWln2ALdRUbNB9YDEkfAzpviJgo7C1xGF4nO" width="100%" alt="Khalid Ahammed, Contributor #005 at ReacherX"></a></p>
+
+🆁&nbsp;**[ReacherX](https://github.com/VecterAI/reacher-x)** (Contributor #005, [19 merged PRs](https://github.com/VecterAI/reacher-x/pulls?q=is%3Apr+author%3Akhalid999devs+is%3Amerged)). I built the [CSV export feature](https://github.com/VecterAI/reacher-x/pull/292) ([write-up](https://www.reacherx.com/blog/export-people-to-csv)), which handles instant in-browser downloads for small lists and resumable background exports up to 200,000 rows, load-tested against 100,100 rows. I also built the [people search benchmark harness](https://github.com/VecterAI/reacher-x/pull/149) and fixed LinkedIn enrichment and qualification recovery issues.
 
 <br>
 
