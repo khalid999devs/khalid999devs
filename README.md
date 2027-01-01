@@ -6,6 +6,8 @@ From July 2025 to June 2026 I was a Full-Stack Software Engineer at [Liftoff (Gy
 
 In open source I have [18 merged pull requests](https://github.com/VecterAI/reacher-x/pulls?q=is%3Apr+author%3Akhalid999devs+is%3Amerged) in ReacherX, an AI people search. The biggest one is the benchmark that shows if the search got better or worse.
 
+I also have my own npm package, [react-native-pose-detection](https://www.npmjs.com/package/react-native-pose-detection), with 6,100+ downloads since August 2026. It finds 33 points on your body, live on the phone.
+
 Here is [a short video of me](https://youtu.be/Jpi2ndPsRYU) and my email is [khalidahammeduzzal@gmail.com](mailto:khalidahammeduzzal@gmail.com).
 
 <br>
@@ -22,7 +24,7 @@ This is my newest app and I built all of it alone. Up to six friends share one r
 
 **ScamOffer** marks the lines in a job offer that look like a scam and says why. It reads any language and it's free.
 
-**react-native-pose-detection** is native Swift and Kotlin with a TypeScript API. It times every detection, picks a speed the phone can hold and slows down when the phone gets warm. It has 5,300+ downloads. The code flying around in the banner is [from this package](https://github.com/khalid999devs/react-native-pose-detection).
+**react-native-pose-detection** is native Swift and Kotlin with a TypeScript API. It times every detection, picks a speed the phone can hold and slows down when the phone gets warm. The code flying around in the banner is [from this package](https://github.com/khalid999devs/react-native-pose-detection).
 
 **Piccove** sorts your photos by topic and finds them by the words in them. It has no internet permission, so it can't send your photos anywhere.
 
